@@ -1,0 +1,19 @@
+# General
+.DS_Store
+*.log
+
+# Design and Requirements Docs
+/*.md
+
+# Media files
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.mp4
+
+# OS generated files
+Thumbs.db
+
+# Any random cache
+.cache/
